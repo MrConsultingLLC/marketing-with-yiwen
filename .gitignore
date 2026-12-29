@@ -1,2 +1,4 @@
 *.pdf
 private/
+*.docx
+.~lock.*
